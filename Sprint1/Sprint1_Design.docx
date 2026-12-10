@@ -1,0 +1,51 @@
+Sprint 1 Design
+
+Pseudocode
+
+START
+
+Creation of the values for each type of coin
+    penny = 0.01
+    nickel = 0.05
+    dime = 0.10
+    quarter = 0.25
+
+Ask the user to enter a coin statement
+
+Set total amount equal to 0
+
+Split the statement using the word "and"
+
+FOR each coin group
+
+    Remove the extra spaces
+
+    Split the group into words
+
+    Get the first word as the quantity
+
+    Get the second word as the denomination
+
+    Convert the quantity to an integer
+
+    IF denomination is penny or pennies
+        We multiply quantity by 0.01
+        Add result to total
+
+    ELSE IF denomination is nickel or nickels
+        We multiply quantity by 0.05
+        Add result to total
+
+    ELSE IF denomination is dime or dimes
+        We multiply quantity by 0.10
+        Add result to total
+
+    ELSE IF denomination is quarter or quarters
+        We multiply quantity by 0.25
+        Add result to total
+
+END FOR
+
+Display total with two decimal places
+
+END

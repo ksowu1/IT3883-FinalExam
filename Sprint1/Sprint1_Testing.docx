@@ -1,0 +1,25 @@
+
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 1 penny and 2 nickels
+0.11
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 4 dimes and 7 quarters
+2.15
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 1 quarter and 3 pennies
+0.28
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 21 pennies and 17 dimes and 52 quarters
+14.91
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 95 dimes and 73 quarters and 22 nickels and 36 pennies
+29.21
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 1 nickel and 17 quarters
+4.30
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 21 nickels and 15 pennies
+1.20
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint1/FinalExam_Sprint1.py
+Enter coin statement: 1 dime and 1 nickel and 1 penny and 1 quarter
+0.41
