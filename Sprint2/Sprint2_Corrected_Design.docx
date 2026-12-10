@@ -1,0 +1,112 @@
+Program Requirements
+
+The program will accept a pseudo-English statement describing an amount of money using coins.
+
+Each coin amount will contain:
+
+A numeric quantity.
+
+A coin denomination written as a word.
+
+The program will recognize:
+
+Penny or pennies
+
+Nickel or nickels
+
+Dime or dimes
+
+Quarter or quarters
+
+The program will use the following coin values:
+
+Penny = $0.01
+
+Nickel = $0.05
+
+Dime = $0.10
+
+Quarter = $0.25
+
+A statement may contain one or more coin groups separated by the word and.
+
+For each coin group, the program will multiply the quantity by the value of the coin.
+
+The program will add all coin values together to determine the total dollar amount.
+
+The final amount will be displayed with two decimal places.
+
+The program will check that the user entered a value before trying to process the statement.
+
+The program will check that each quantity can be converted to a number.
+
+If the user enters an unsupported coin denomination, the program will display an error message instead of silently ignoring it.
+
+Invalid input should not cause the program to crash.
+
+
+
+Sprint 2 – Corrected Design
+
+Pseudocode
+
+START
+
+Create values for each type of coin:
+    penny = 0.01
+    nickel = 0.05
+    dime = 0.10
+    quarter = 0.25
+
+Ask the user to enter a coin statement
+
+IF the statement is empty
+    Display an error message
+    END program
+
+Set total amount equal to 0
+
+Split the statement using the word "and"
+
+FOR each coin group
+
+    Remove extra spaces
+
+    Split the group into words
+
+    IF the group does not contain at least two parts
+        Display an invalid input message
+        END program
+
+    Get the first word as the quantity
+    Get the second word as the denomination
+
+    TRY to convert quantity to an integer
+
+    IF quantity cannot be converted
+        Display an invalid quantity message
+        END program
+
+    IF denomination is penny or pennies
+        Multiply quantity by 0.01
+
+    ELSE IF denomination is nickel or nickels
+        Multiply quantity by 0.05
+
+    ELSE IF denomination is dime or dimes
+        Multiply quantity by 0.10
+
+    ELSE IF denomination is quarter or quarters
+        Multiply quantity by 0.25
+
+    ELSE
+        Display an unsupported coin message
+        END program
+
+    Add the coin value to total
+
+END FOR
+
+Display total with two decimal places
+
+END

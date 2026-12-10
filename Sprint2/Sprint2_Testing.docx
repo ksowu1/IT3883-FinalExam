@@ -1,0 +1,14 @@
+
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint2/FinalExam_Sprint2.py
+Enter coin statement: 1 penny and 2 nickels
+0.11
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint2/FinalExam_Sprint2.py
+Enter coin statement: abc pennies
+Error: Coin quantity must be a number.
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint2/FinalExam_Sprint2.py
+Enter coin statement: 5 dollars
+Error: Unsupported coin denomination.
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ python Sprint2/FinalExam_Sprint2.py
+Enter coin statement: 
+Error: No coin statement was entered.
+@ksowu1 ➜ /workspaces/IT3883-FinalExam (main) $ 
